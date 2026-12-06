@@ -1,7 +1,7 @@
 name := "poolmate"
 organization := "objektwerks"
 version := "7.0.0"
-scalaVersion := "3.10.1"
+scalaVersion := "3.10.2-RC1"
 libraryDependencies ++= {
   val slickVersion = "3.5.1"
   Seq(
